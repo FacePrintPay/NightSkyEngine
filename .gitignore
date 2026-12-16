@@ -95,3 +95,8 @@ Doxygen/
 
 NightSkyEngine.sln.DotSettings.user
 NightSkyEngine.uproject.DotSettings.user
+.vercel
+node_modules/
+*.bak
+*.log
+__pycache__/

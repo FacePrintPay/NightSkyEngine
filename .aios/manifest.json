@@ -1,17 +1,20 @@
 {
-  "project": "nightskyengine",
-  "tagline": "AI OS runtime",
-  "ai_os": true,
-  "layers": {
-    "ui": ["TypeScript", "HTML", "CSS"],
-    "orchestration": ["Python", "Agent loops", "Memory", "Model routing"],
-    "system_engine": ["C++", "Rust", "Vector DB", "LLM runtime"],
-    "kernel_core": ["C", "Assembly", "HAL", "MMU"]
+  "service": "NightSkyEngine",
+  "repo": "FacePrintPay/NightSkyEngine",
+  "license": "MIT",
+  "visibility": "public",
+  "fork_dependent": true,
+  "upstream_repo": "WistfulHopes/NightSkyEngine",
+  "original_developer": "WistfulHopes",
+  "vertical_layer": "LAYER_3_PORTALS_CANVAS",
+  "schema_role": "End-user web portal, interactive canvas & sponsorship UI.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=NightSkyEngine&repo=FacePrintPay/NightSkyEngine",
+  "system_graph_webview": "https://github.io?node=NightSkyEngine&repo=FacePrintPay/NightSkyEngine",
+  "stack": {
+    "HTML": 4,
+    "SQL": 1,
+    "Shell": 1
   },
-  "agents": [
-    "Security controls",
-    "Memory orchestration",
-    "Tool routing",
-    "Governed execution"
-  ]
+  "updated_at": "2026-12-16T12:58:17Z"
 }

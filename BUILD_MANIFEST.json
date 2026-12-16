@@ -1,0 +1,11 @@
+{
+  "node": "NightSkyEngine",
+  "repo": "FacePrintPay/NightSkyEngine",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/NightSkyEngine_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 3113,
+  "ts": "2026-12-16T12:58:17Z"
+}
